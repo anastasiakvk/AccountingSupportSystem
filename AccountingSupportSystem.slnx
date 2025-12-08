@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="AccountingSupportSystem/DAL.csproj" />
+  <Folder Name="/Catalog/">
+    <Project Path="DAL/DAL.csproj" />
+  </Folder>
 </Solution>
